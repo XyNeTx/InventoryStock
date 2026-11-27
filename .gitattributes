@@ -1,0 +1,18 @@
+# ให้ git ตัดสินเองว่าไฟล์ไหนเป็น text แล้วเก็บใน repo เป็น LF
+* text=auto
+
+# ไฟล์ที่ต้องเป็น LF เสมอ (รันใน Linux/Docker)
+*.sh   text eol=lf
+*.yml  text eol=lf
+*.yaml text eol=lf
+
+# ไฟล์ที่ต้องเป็น CRLF เสมอ (รันบน Windows)
+*.cmd  text eol=crlf
+*.bat  text eol=crlf
+*.ps1  text eol=crlf
+
+# ไฟล์ binary ไม่ต้องแปลง
+*.png  binary
+*.jpg  binary
+*.mdf  binary
+*.ldf  binary

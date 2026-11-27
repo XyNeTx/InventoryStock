@@ -483,3 +483,5 @@ $RECYCLE.BIN/
 secrets/machine-key
 data/Entropy.bin
 src/InventoryStock.Api/appsettings.Development.json
+
+.env*
