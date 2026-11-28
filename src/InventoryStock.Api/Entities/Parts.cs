@@ -1,5 +1,3 @@
-using System;
-
 namespace InventoryStock.Api.Entities;
 
 public class Part

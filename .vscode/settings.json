@@ -1,0 +1,10 @@
+{
+  // เติม type จาก namespace ที่ยังไม่ได้ using (ปิดไว้โดย default ใน VS Code)
+  "dotnet.completion.showCompletionItemsFromUnimportedNamespaces": true,
+
+  // จัด using ให้เรียบร้อยตอน save
+  "editor.codeActionsOnSave": {
+    "source.addMissingImports": "explicit",
+    "source.organizeImports": "explicit"
+  }
+}

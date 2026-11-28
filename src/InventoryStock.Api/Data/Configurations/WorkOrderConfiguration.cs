@@ -1,4 +1,3 @@
-using System;
 using InventoryStock.Api.Entities;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Metadata.Builders;
@@ -25,6 +24,6 @@ public class WorkOrderConfiguration : IEntityTypeConfiguration<WorkOrder>
             .WithMany()
             .HasForeignKey(w => w.PartId)
             .OnDelete(DeleteBehavior.Restrict);
-        
+
     }
 }

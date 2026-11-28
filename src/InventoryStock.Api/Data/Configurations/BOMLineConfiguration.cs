@@ -1,4 +1,3 @@
-using System;
 using InventoryStock.Api.Entities;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Metadata.Builders;
@@ -29,6 +28,6 @@ public class BOMLineConfiguration : IEntityTypeConfiguration<BOMLine>
             .HasForeignKey(b => b.ChildPartId)
             .OnDelete(DeleteBehavior.Restrict);
 
-        builder.HasIndex(x=> new { x.ParentPartId, x.ChildPartId }).IsUnique();    
+        builder.HasIndex(x => new { x.ParentPartId, x.ChildPartId }).IsUnique();
     }
 }

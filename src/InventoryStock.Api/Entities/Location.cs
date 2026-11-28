@@ -1,5 +1,3 @@
-using System;
-
 namespace InventoryStock.Api.Entities;
 
 public class Location
@@ -14,8 +12,8 @@ public class Location
 }
 
 /// <summary>
-    /// Location Type Enum
-    /// </summary>
+/// Location Type Enum
+/// </summary>
 public enum LocationEnum
 {
     Storage,

@@ -1,4 +1,3 @@
-using System;
 using InventoryStock.Api.Entities;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Metadata.Builders;

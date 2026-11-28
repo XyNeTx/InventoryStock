@@ -1,4 +1,3 @@
-using System;
 using InventoryStock.Api.Entities;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Metadata.Builders;
@@ -9,7 +8,7 @@ public class StockMovementConfiguration : IEntityTypeConfiguration<StockMovement
 {
     public void Configure(EntityTypeBuilder<StockMovement> builder)
     {
-        builder.ToTable("StockMovement",t =>
+        builder.ToTable("StockMovement", t =>
         {
             t.HasCheckConstraint("CK_StockMovement_Qty_NotZero", "[Qty] <> 0");
         });
