@@ -17,7 +17,7 @@ public static class DevEndpoints
         return app;
     }
 
-    private static IResult ModelCheck(InventoryDbContext db, CancellationToken ct)
+    private static IResult ModelCheck(InventoryDbContext db)
     {
         return TypedResults.Ok(db.Model.GetEntityTypes()
             .SelectMany(e => e.GetProperties())

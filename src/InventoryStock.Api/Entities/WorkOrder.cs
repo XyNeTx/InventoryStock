@@ -8,8 +8,8 @@ public class WorkOrder
     public decimal Qty { get; set; }
     public required WorkOrderStatus Status { get; set; }
     public DateTime CreatedAt { get; set; }
-    public Part Part { get; set; } = null!;
     public DateTime? CompletedAt { get; set; }
+    public Part Part { get; set; } = null!;
 }
 
 public enum WorkOrderStatus
