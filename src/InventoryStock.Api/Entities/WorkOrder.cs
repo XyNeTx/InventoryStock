@@ -1,5 +1,3 @@
-using System;
-
 namespace InventoryStock.Api.Entities;
 
 public class WorkOrder
@@ -11,6 +9,7 @@ public class WorkOrder
     public required WorkOrderStatus Status { get; set; }
     public DateTime CreatedAt { get; set; }
     public Part Part { get; set; } = null!;
+    public DateTime? CompletedAt { get; set; }
 }
 
 public enum WorkOrderStatus

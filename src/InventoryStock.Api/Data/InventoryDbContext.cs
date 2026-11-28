@@ -1,10 +1,10 @@
-using System;
+using InventoryStock.Api.Data.Converters;
 using InventoryStock.Api.Entities;
 using Microsoft.EntityFrameworkCore;
 
 namespace InventoryStock.Api.Data;
 
-public class InventoryDbContext (DbContextOptions<InventoryDbContext> options) : DbContext(options)
+public class InventoryDbContext(DbContextOptions<InventoryDbContext> options) : DbContext(options)
 {
     public DbSet<Warehouse> Warehouse => Set<Warehouse>();
     public DbSet<Location> Location => Set<Location>();
@@ -25,5 +25,6 @@ public class InventoryDbContext (DbContextOptions<InventoryDbContext> options) :
         configurationBuilder.Properties<decimal>().HavePrecision(18, 4);
         configurationBuilder.Properties<string>().HaveMaxLength(100);
         configurationBuilder.Properties<Enum>().HaveConversion<string>().HaveMaxLength(20);
+        configurationBuilder.Properties<DateTime>().HaveConversion<UtcDateTimeConverter>();
     }
 }
