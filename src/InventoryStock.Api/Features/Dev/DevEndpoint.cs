@@ -9,7 +9,7 @@ public static class DevEndpoints
         var group = app.MapGroup("/dev")
                         .WithTags("DEVs");
 
-        group.MapGet("/model-check", ModelCheckAsync)
+        group.MapGet("/model-check", ModelCheck)
         .WithName("ModelCheck")
         .WithSummary("ใช้เพื่อเช็ค Model ตอน Dev");
 
@@ -17,7 +17,7 @@ public static class DevEndpoints
         return app;
     }
 
-    private static IResult ModelCheckAsync(InventoryDbContext db, CancellationToken ct)
+    private static IResult ModelCheck(InventoryDbContext db, CancellationToken ct)
     {
         return TypedResults.Ok(db.Model.GetEntityTypes()
             .SelectMany(e => e.GetProperties())

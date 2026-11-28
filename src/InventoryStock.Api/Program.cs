@@ -28,9 +28,9 @@ if (app.Environment.IsDevelopment())
 {
     app.MapOpenApi();
     app.MapScalarApiReference();
+    app.MapDevEndpoints();
 }
 
 app.UseHttpsRedirection();
-app.MapDevEndpoints();
 
 app.Run();
