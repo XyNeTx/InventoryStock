@@ -1,4 +1,5 @@
 using InventoryStock.Api.Data;
+using InventoryStock.Api.Features.Dev;
 using Microsoft.EntityFrameworkCore;
 using Scalar.AspNetCore;
 
@@ -30,5 +31,6 @@ if (app.Environment.IsDevelopment())
 }
 
 app.UseHttpsRedirection();
+app.MapDevEndpoints();
 
 app.Run();
